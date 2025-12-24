@@ -1,0 +1,16 @@
+[
+  {
+    "adapter": "Debugpy",
+    "label": "Start Django in Debug",
+    "request": "launch",
+    "program": "$ZED_WORKTREE_ROOT/manage.py",
+    "args": ["runserver"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "django": true,
+    "justMyCode": false,
+    "subProcess": true,
+    "autoReload": {
+      "enable": true,
+    },
+  },
+]
